@@ -1,0 +1,15 @@
+[project]
+name = "C-star"
+version = "0.1.0"
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "ares-sc2",
+    "torch",
+    "torchrl",
+    "tensorboard",
+    "tqdm",
+    
+]
+
+[tool.uv.sources]
+ares-sc2 = { path = "ares-sc2" }
